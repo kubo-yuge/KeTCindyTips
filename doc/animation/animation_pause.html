@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>アニメーションの一時停止</title>
+  <style>
+    body {
+      max-width: 760px;
+      margin: 2.5rem auto;
+      padding: 0 1.25rem;
+      color: #222;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
+                   "Yu Gothic", Meiryo, sans-serif;
+      line-height: 1.85;
+    }
+    h1 {
+      font-size: 1.7rem;
+      line-height: 1.4;
+      margin-bottom: 1.5rem;
+    }
+    p { margin: 1rem 0; }
+    pre {
+      padding: 0.9rem 1rem;
+      overflow-x: auto;
+      background: #f3f3f3;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      line-height: 1.5;
+    }
+    a { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>アニメーションの一時停止</h1>
+
+    <p>
+      KeTCindyで作成したアニメーションで[Pause]ボタンが正しく一時停止として動かない場合は，
+      KETlibスロットに，次の1行を追加してみてください。
+    </p>
+
+    <pre><code>import("anmationver040530.txt");</code></pre>
+
+    <p>
+      これは，Animationparam関数をketcindy4.5.30のものに戻します。
+      必要なファイルは，下のリンクからダウンロードしてください。
+    </p>
+
+    <p>
+      <a href="anmationver040530.txt" download>anmationver040530.txt</a>
+    </p>
+  </main>
+</body>
+</html>

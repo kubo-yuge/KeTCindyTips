@@ -1,0 +1,28 @@
+// Pause,Revボタンによる動作を以前の仕様に戻すため，これを読み込み，
+// Animationparam関数をketcindy4.5.30に戻す。
+
+
+////%Animationparam start////
+Animationparam(start,ratio,stop):=( //190524
+//help:Animationparam(S.x,5,30);
+//help:Animationparam(0,5,[-100,100]);
+//  Animeflg,sstart,Dirflg,Current,sorg are used in animation buttons
+  regional(rng);
+  if(islist(stop),rng=stop,rng=[start,stop]);
+  if(isreal(Animeflg),
+    if(Animeflg==1,
+      sstart=Dirflg*ratio*seconds()+sorg;
+//    ,
+//      Animeflg=""; sstart=0; //250604//ここの影響(kubo)
+    );
+  ,
+    Current=start;
+    sstart=start;
+  );
+  if((sstart<=rng_1)%(sstart>=rng_2), //190528
+    if(sstart<=rng_1,sstart=rng_1, sstart=rng_2); //190528
+    stopanimation();
+  );
+  sstart;
+);
+////%Animationparam end////
